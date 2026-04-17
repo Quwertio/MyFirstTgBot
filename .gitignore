@@ -1,0 +1,19 @@
+# Environment variables (contains secret bot token)
+.env
+
+# Bot persistent data
+data.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
